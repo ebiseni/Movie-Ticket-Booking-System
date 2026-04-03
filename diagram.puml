@@ -1,0 +1,27 @@
+@startuml
+
+class Movie {
+  -title: String
+  -price: Number
+  -availableSeats: Number
+  {static} totalMovies: Number
+
+  + constructor(title, price, availableSeat)
+  + bookSeat(): void
+  + getMovieInfo(): void
+  {static} getTotalMovies(): Number
+}
+
+class Customer {
+  -name: String
+  -email: String
+  -bookedMovies: Array
+
+  + constructor(name, email)
+  + bookMovie(movie: Movie): void
+  + listBooking(): void
+}
+
+Customer --> Movie : books
+
+@enduml
