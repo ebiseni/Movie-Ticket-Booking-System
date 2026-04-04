@@ -42,7 +42,7 @@ class Customer {
   // Method to book a movie for the customer
   bookMovies(movie) {
     if (movie.availableSeats > 0) {
-      movie.bookSeats(56);
+      movie.bookSeats();
       this.bookedMovies.push(movie.title);
     } else {
       console.log(`Booking failed for ${movie.title}`);
@@ -102,3 +102,5 @@ console.log("..........................");
 console.log("..........................");
 
 console.log("Total Movies", Movie.getTotalMovies());
+
+movie1.bookSeats();
