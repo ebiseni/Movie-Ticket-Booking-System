@@ -4,7 +4,7 @@ The Movie Ticket Booking System allows customers to book tickets for movies show
 
 ## UML Diagram
 
-![Movie System UML](diagram.puml)
+![Movie System UML](diagram.png)
 
 ## Classes
 
