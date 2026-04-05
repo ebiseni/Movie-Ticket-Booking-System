@@ -52,4 +52,4 @@ Customer interacts with Movie objects to book tickets.
 
 ## Author
 
-Ebiseni Adetokunbo (FE)
+Adetokunbo Ebiseni (FE)

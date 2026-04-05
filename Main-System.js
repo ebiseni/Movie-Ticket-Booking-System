@@ -91,6 +91,7 @@ console.log("..........................");
 console.log("..........................");
 console.log("..........................");
 
+// Booking movies for customer2
 customer2.bookMovies(movie3);
 customer2.bookMovies(movie4);
 
@@ -105,6 +106,5 @@ console.log("..........................");
 console.log("..........................");
 console.log("..........................");
 
+// Display total movies count
 console.log("Total Movies", Movie.getTotalMovies());
-
-movie1.bookSeats();
