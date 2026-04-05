@@ -53,13 +53,14 @@ class Customer {
     console.log(`${this.name} booked:, ${this.bookedMovies}`);
   }
 }
-
+// Creating movie instances
 const movie1 = new Movie("Peaky Blinders", 10, 200);
 const movie2 = new Movie("The Godfather", 12, 150);
 const movie3 = new Movie("Game of Thrones", 15, 180);
 const movie4 = new Movie("The Dark Knight", 8, 220);
 const movie5 = new Movie("Ozark", 9, 100);
 
+// Creating customer instances
 const customer1 = new Customer("Tkay", "tkay@gmail.com");
 const customer2 = new Customer("Zik", "zik@gmail.com");
 const customer3 = new Customer("Fade", "fade@gmail.com");
@@ -75,6 +76,7 @@ console.log("..........................");
 console.log("..........................");
 console.log("..........................");
 
+// Booking movies for customers
 customer1.bookMovies(movie1);
 customer1.bookMovies(movie2);
 
@@ -82,6 +84,7 @@ console.log("..........................");
 console.log("..........................");
 console.log("..........................");
 
+// List the booked movies for customer1
 customer1.listBooking();
 
 console.log("..........................");
@@ -95,6 +98,7 @@ console.log("..........................");
 console.log("..........................");
 console.log("..........................");
 
+// List the booked movies for customer2
 customer2.listBooking();
 
 console.log("..........................");
